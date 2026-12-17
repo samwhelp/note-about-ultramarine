@@ -10,14 +10,6 @@ has_children: false
 
 
 
-## News
-
-* [Ultramarine 43 is Cooking with Gas](https://blog.fyralabs.com/ultramarine-43-release/)
-* [Ultramarine Linux 40 Rains Down](https://blog.fyralabs.com/ultramarine-40-release/)
-
-
-
-
 ## Ultramarine Linux
 
 * [Ultramarine Linux](https://ultramarine-linux.org/)
