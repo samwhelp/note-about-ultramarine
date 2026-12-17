@@ -46,37 +46,37 @@ parent: ISO
 
 ### iso-download.txt
 
-先產生一個檔案「iso-download.txt」，內容如下
+先產生一個檔案「`iso-download.txt`」，內容如下
 
 ```
 
-https://images.fyralabs.com/isos/ultramarine/43/ultramarine-xfce-43-live-x86_64.iso
-https://images.fyralabs.com/isos/ultramarine/43/ultramarine-plasma-43-live-x86_64.iso
-https://images.fyralabs.com/isos/ultramarine/43/ultramarine-budgie-43-live-x86_64.iso
-https://images.fyralabs.com/isos/ultramarine/43/ultramarine-gnome-43-live-x86_64.iso
+https://images.fyralabs.com/isos/ultramarine/45/ultramarine-45-live-anaconda-x86_64.iso
+https://images.fyralabs.com/isos/ultramarine/45/ultramarine-xfce-45-live-anaconda-x86_64.iso
+https://images.fyralabs.com/isos/ultramarine/45/ultramarine-gnome-45-live-anaconda-x86_64.iso
+https://images.fyralabs.com/isos/ultramarine/45/ultramarine-niri-45-live-anaconda-x86_64.iso
 
 
 
 
-https://images.fyralabs.com/isos/ultramarine/43/ultramarine-xfce-43-live-x86_64.iso.sha256sum
-https://images.fyralabs.com/isos/ultramarine/43/ultramarine-plasma-43-live-x86_64.iso.sha256sum
-https://images.fyralabs.com/isos/ultramarine/43/ultramarine-budgie-43-live-x86_64.iso.sha256sum
-https://images.fyralabs.com/isos/ultramarine/43/ultramarine-gnome-43-live-x86_64.iso.sha256sum
+https://images.fyralabs.com/isos/ultramarine/45/ultramarine-45-live-anaconda-x86_64.iso.sha256sum
+https://images.fyralabs.com/isos/ultramarine/45/ultramarine-xfce-45-live-anaconda-x86_64.iso.sha256sum
+https://images.fyralabs.com/isos/ultramarine/45/ultramarine-gnome-45-live-anaconda-x86_64.iso.sha256sum
+https://images.fyralabs.com/isos/ultramarine/45/ultramarine-niri-45-live-anaconda-x86_64.iso.sha256sum
 
 ```
 
 
 ### iso-download.sh
 
-接著執行下面的指令，就會下載剛剛「iso-download.txt」裡面所列的檔案
+接著執行下面的指令，就會下載剛剛「`iso-download.txt`」裡面所列的檔案
 
 ``` sh
 wget -c -i iso-download.txt
 ```
 
-> 關於「-c」指的是續傳
+> 關於「`-c`」指的是續傳
 
-> 關於「-i iso-download.txt」，指的是下載「iso-download.txt」裡面所列的檔案
+> 關於「`-i iso-download.txt`」，指的是下載「`iso-download.txt`」裡面所列的檔案
 
 
 
@@ -97,7 +97,7 @@ wget -c -i iso-download.txt
 
 | Spins | ISO | Checksum |
 | ----- | --- | -------- |
-| Xfce | [ultramarine-xfce-43-live-x86_64.iso](https://images.fyralabs.com/isos/ultramarine/43/ultramarine-xfce-43-live-x86_64.iso) | [ultramarine-xfce-43-live-x86_64.iso.sha256sum](https://images.fyralabs.com/isos/ultramarine/43/ultramarine-xfce-43-live-x86_64.iso.sha256sum) |
-| Kde Plasma | [ultramarine-plasma-43-live-x86_64.iso](https://images.fyralabs.com/isos/ultramarine/43/ultramarine-plasma-43-live-x86_64.iso) | [ultramarine-plasma-43-live-x86_64.iso.sha256sum](https://images.fyralabs.com/isos/ultramarine/43/ultramarine-plasma-43-live-x86_64.iso.sha256sum) |
-| Budgie | [ultramarine-budgie-43-live-x86_64.iso](https://images.fyralabs.com/isos/ultramarine/43/ultramarine-budgie-43-live-x86_64.iso) | [ultramarine-budgie-43-live-x86_64.iso.sha256sum)](https://images.fyralabs.com/isos/ultramarine/43/ultramarine-budgie-43-live-x86_64.iso.sha256sum) |
-| Gnome Shell | [ultramarine-gnome-43-live-x86_64.iso](https://images.fyralabs.com/isos/ultramarine/43/ultramarine-gnome-43-live-x86_64.iso) | [ultramarine-gnome-43-live-x86_64.iso.sha256sum](https://images.fyralabs.com/isos/ultramarine/43/ultramarine-gnome-43-live-x86_64.iso.sha256sum) |
+| Kde Plasma | [ultramarine-45-live-anaconda-x86_64.iso](https://images.fyralabs.com/isos/ultramarine/45/ultramarine-45-live-anaconda-x86_64.iso) | [ultramarine-45-live-anaconda-x86_64.iso.sha256sum](https://images.fyralabs.com/isos/ultramarine/45/ultramarine-45-live-anaconda-x86_64.iso.sha256sum) |
+| Xfce | [ultramarine-xfce-45-live-anaconda-x86_64.iso](https://images.fyralabs.com/isos/ultramarine/45/ultramarine-xfce-45-live-anaconda-x86_64.iso) | [ultramarine-xfce-45-live-anaconda-x86_64.iso.sha256sum](https://images.fyralabs.com/isos/ultramarine/45/ultramarine-xfce-45-live-anaconda-x86_64.iso.sha256sum) |
+| Gnome Shell | [ultramarine-gnome-45-live-anaconda-x86_64.iso](https://images.fyralabs.com/isos/ultramarine/45/ultramarine-gnome-45-live-anaconda-x86_64.iso) | [ultramarine-gnome-45-live-anaconda-x86_64.iso.sha256sum](https://images.fyralabs.com/isos/ultramarine/45/ultramarine-gnome-45-live-anaconda-x86_64.iso.sha256sum) |
+| Niri | [ultramarine-niri-45-live-anaconda-x86_64.iso](https://images.fyralabs.com/isos/ultramarine/45/ultramarine-niri-45-live-anaconda-x86_64.iso) | [ultramarine-niri-45-live-anaconda-x86_64.iso.sha256sum))](https://images.fyralabs.com/isos/ultramarine/45/ultramarine-niri-45-live-anaconda-x86_64.iso.sha256sum) |
